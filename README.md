@@ -355,8 +355,8 @@
 
         <div class="card">
             <h3>Laboratory Task 3</h3>
-            <p>dito ilalagay ang link pero di ko pa nilagay dahil wala pa ray mo</p>
-            <a href="lab%20task2%20midterms%20term%202%20prog.pdf" target="_blank">View PDF</a>
+            <p>LabTask 3 (1).pdf</p>
+            <a href="LabTask 3 (1).pdf" target="_blank">View PDF</a>
         </div>
 
     </div>
