@@ -4,7 +4,7 @@
 
 
 
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -31,8 +31,8 @@
             position: fixed;
             top: 0;
             left: 0;
-            width: 100%;
-            height: 100%;
+            width: 100vw;
+            height: 100vh;
             object-fit: cover;
             z-index: -2;
             pointer-events: none;
@@ -126,7 +126,7 @@
             align-items: center;
             gap: 35px;
             padding: 22px 5%;
-            background: #110a1c;
+            background: rgba(17, 10, 28, 0.45);
             position: sticky;
             top: 0;
             z-index: 100;
@@ -193,7 +193,7 @@
             width: 100%;
             height: 570px;
             object-fit: cover;
-            background: #171024;
+            background: rgba(23, 16, 36, 0.58);
             border: 4px solid #bd83ff;
             border-radius: 18px;
             box-shadow: 0 0 30px #a855f7;
@@ -247,7 +247,7 @@
             flex: 1 1 220px;
             max-width: 280px;
             padding: 25px;
-            background: #171024;
+            background: rgba(23, 16, 36, 0.58);
             border: 1px solid #a855f7;
             border-radius: 15px;
             box-shadow: 0 0 15px #5b238c;
@@ -284,7 +284,7 @@
             max-width: 350px;
             min-height: 190px;
             padding: 30px;
-            background: #171024;
+            background: rgba(23, 16, 36, 0.58);
             border: 2px solid #8b4bd1;
             border-radius: 15px;
             box-shadow: 0 0 15px #5b238c;
@@ -363,7 +363,7 @@
             width: 100%;
             text-align: center;
             padding: 30px;
-            background: #110a1c;
+            background: rgba(17, 10, 28, 0.45);
             color: #a98bc5;
         }
 
@@ -490,7 +490,7 @@
 <body>
 
     <!-- VIDEO BACKGROUND -->
-    <video id="vidssave.com I WILL SURVIVE _ GOJO VS SUKUNA MANGA ANIMATION JUJUTSU KAISEN 4K60FPS 360P.mp4" autoplay muted loop playsinline>
+    <video id="bg-video" autoplay muted loop playsinline>
         <source src="vidssave.com I WILL SURVIVE _ GOJO VS SUKUNA MANGA ANIMATION JUJUTSU KAISEN 4K60FPS 360P.mp4" type="video/mp4">
     </video>
 
@@ -665,7 +665,7 @@
         <button onclick="toggleMusic()" id="musicBtn">PLAY</button>
     </div>
 
-    <audio id="vidssave.com I WILL SURVIVE _ GOJO VS SUKUNA MANGA ANIMATION JUJUTSU KAISEN 4K60FPS 128KBPS.mp3" loop>
+    <audio id="bgMusic" preload="auto" loop>
         <source src="vidssave.com I WILL SURVIVE _ GOJO VS SUKUNA MANGA ANIMATION JUJUTSU KAISEN 4K60FPS 128KBPS.mp3" type="audio/mpeg">
     </audio>
 
@@ -682,19 +682,15 @@
             const button = document.getElementById("musicBtn");
 
             if (music.paused) {
-
                 music.play().then(() => {
                     button.textContent = "PAUSE";
                 }).catch(() => {
                     button.textContent = "PLAY";
-                    alert("Please check that background.mp3 is uploaded to your GitHub repository.");
+                    alert("Music could not play. Check that the MP3 file is uploaded to the same GitHub folder as index.html and that its filename matches exactly.");
                 });
-
             } else {
-
                 music.pause();
                 button.textContent = "PLAY";
-
             }
         }
 
