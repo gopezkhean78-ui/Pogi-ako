@@ -374,17 +374,17 @@
 
             <div class="card">
                 <h3>Final Task 1</h3>
-                <p>dito ilalagay ang link pero di ko pa nilagay dahil wala. ray mo </p>
+                <p> NONE </p>
             </div>
 
             <div class="card">
                 <h3>Final Task 2</h3>
-                <p>dito ilalagay ang link pero di ko pa nilagay dahil wala. ray mo</p>
+                <p> NONE </p>
             </div>
 
             <div class="card">
                 <h3>Final Task 3</h3>
-                <p>dito ilalagay ang link pero di ko pa nilagay dahil wala. ray mo</p>
+                <p> NONE </p>
             </div>
 
         </div>
