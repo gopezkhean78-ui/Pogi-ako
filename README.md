@@ -624,8 +624,8 @@
             <!-- LABORATORY TASK 4 -->
             <div class="card">
                 <h3>Laboratory Task 4</h3>
-                <p>LabTask 4.pdf</p>
-                <a href="LabTask%204.pdf" target="_blank">View PDF</a>
+                <p>Lab Task 4_Gopez_Khean.pdf</p>
+                <a href="Lab Task 4_Gopez_Khean.pdf" target="_blank">View PDF</a>
             </div>
 
         </div>
