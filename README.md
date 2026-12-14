@@ -2,6 +2,8 @@
 
 
 
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -18,10 +20,22 @@
         }
 
         body {
-            background: #090510;
+            background: transparent;
             color: white;
             font-family: Arial, sans-serif;
             overflow-x: hidden;
+        }
+
+        /* VIDEO BACKGROUND */
+        #bg-video {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -2;
+            pointer-events: none;
         }
 
         /* DOMAIN EXPANSION INTRO */
@@ -474,6 +488,11 @@
 </head>
 
 <body>
+
+    <!-- VIDEO BACKGROUND -->
+    <video id="bg-video" autoplay muted loop playsinline>
+        <source src="domain-background.mp4" type="video/mp4">
+    </video>
 
     <!-- DOMAIN EXPANSION INTRO -->
     <div class="intro-screen" id="intro">
