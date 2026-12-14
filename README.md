@@ -1,10 +1,5 @@
 
-
-
-
-
-
-
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -284,7 +279,7 @@
             max-width: 350px;
             min-height: 190px;
             padding: 30px;
-            background: rgba(23, 16, 36, 0.58);
+            background: #171024;
             border: 2px solid #8b4bd1;
             border-radius: 15px;
             box-shadow: 0 0 15px #5b238c;
@@ -624,6 +619,13 @@
                 <h3>Laboratory Task 3</h3>
                 <p>LabTask 3 (1).pdf</p>
                 <a href="LabTask%203%20(1).pdf" target="_blank">View PDF</a>
+            </div>
+
+            <!-- LABORATORY TASK 4 -->
+            <div class="card">
+                <h3>Laboratory Task 4</h3>
+                <p>LabTask 4.pdf</p>
+                <a href="LabTask%204.pdf" target="_blank">View PDF</a>
             </div>
 
         </div>
